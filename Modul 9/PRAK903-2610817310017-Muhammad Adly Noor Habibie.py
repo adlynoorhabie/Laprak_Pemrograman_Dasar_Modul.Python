@@ -2,8 +2,8 @@ N = int(input())
 
 cities = []
 for _ in range(N):
-    data = input().rsplit(maxsplit=2)
-    name = data[0]
+    data = input().split()
+    name = " ".join(data[:-2])
     latitude = float(data[1])
     longitude = float(data[2])
 
