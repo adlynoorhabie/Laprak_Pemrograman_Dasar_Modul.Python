@@ -1,4 +1,4 @@
-item = input().replace(',', '').split()
+item = input().split(',')
 added_item = input()
 already_had_item = input()
 
