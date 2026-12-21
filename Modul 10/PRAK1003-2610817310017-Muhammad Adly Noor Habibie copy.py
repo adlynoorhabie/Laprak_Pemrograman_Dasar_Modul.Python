@@ -8,4 +8,4 @@ def digit_total(n):
 
 result = digit_total(Input_variabel)
 
-print(f"Total digit dari {Input_variabel} adalah {result}")
+print(f"Jumlah digit dari {Input_variabel} adalah {result}")
