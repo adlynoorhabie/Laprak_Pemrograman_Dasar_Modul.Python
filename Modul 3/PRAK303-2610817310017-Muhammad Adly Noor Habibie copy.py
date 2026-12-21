@@ -1,8 +1,8 @@
-N = int(input()) 
+N = int(input())
 
 if N > 0:
-	print("positif")
+	print("Positif")
 elif N < 0:
-	print("negatif")
+	print("Negatif")
 else:
 	print("nol")
